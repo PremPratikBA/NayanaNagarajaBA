@@ -6,8 +6,8 @@ import resumeData from '../data/resume.json';
 export default function Extra() {
   return (
     <section id="extra" className="py-12 px-6 md:px-12 lg:px-24 relative z-10 bg-slate-950/30">
-      <div className="max-w-4xl mx-auto">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+      <div className="max-w-5xl mx-auto">
+        <div className="flex flex-col gap-12">
           {resumeData.extra.map((section, index) => (
             <motion.div
               key={index}
