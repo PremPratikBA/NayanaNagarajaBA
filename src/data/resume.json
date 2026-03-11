@@ -1,0 +1,101 @@
+{
+  "basics": {
+    "name": "NAYANA KOTRAPPA NAGARJA",
+    "title": "Certified Business Analyst | ERP/SAP Specialist",
+    "summary": "Results-driven Business Analyst with 2+ years of experience working at the intersection of business and IT in ERP/SAP environments. Proven ability to deliver product integration support, requirements engineering, and cross-functional stakeholder coordination for enterprise clients. Skilled in analyzing system workflows, identifying process gaps, and supporting SLA-driven issue resolution with consistent product documentation and knowledge management.",
+    "location": "Bangalore, India",
+    "email": "nayananagarja47@gmail.com",
+    "phone": "+91 7338627004",
+    "links": [
+      {
+        "name": "LinkedIn",
+        "url": "linkedin.com/in/nayana-kn"
+      }
+    ]
+  },
+  "experience": [
+    {
+      "company": "Knack Systems",
+      "role": "Business Analyst & Junior Product Lead",
+      "dates": "2022 – 2024",
+      "location": "Mumbai, India",
+      "project": "B2B E-Commerce Platform (Electrolux & Frigidaire)",
+      "bullets": [
+        "Acted as the primary interface between business units (Sales, Logistics, Finance) and IT teams, supporting product integration and ensuring alignment of requirements and system capabilities.",
+        "Led requirement analysis for a B2B e-commerce platform enabling global businesses to place bulk orders with custom factory-source selection, streamlining procurement workflows.",
+        "Partnered with product and engineering leads to prioritize and groom backlog, improving delivery predictability and reducing sprint spillovers by maintaining stable velocity across releases.",
+        "Conducted AS-IS and TO-BE process mapping to identify functional gaps and operational inefficiencies across client workflows.",
+        "Spearheaded UAT coordination including test case preparation, regression testing, and defect tracking — resulting in 90%+ defect-free deployments and a 20% reduction in post-production issues.",
+        "Managed post-implementation queries and change requests, working closely with developers to ensure timely SLA-driven resolution.",
+        "Developed comprehensive SOPs and training materials; implemented knowledge management practices in Confluence, reducing onboarding time and document retrieval effort by 50%."
+      ]
+    },
+    {
+      "company": "Xanadu Realty",
+      "role": "Category Management Intern",
+      "dates": "June 2021 – Sept 2021",
+      "location": "Mumbai, India",
+      "bullets": [
+        "Assisted Strategy and Business Development teams in deep-dive market research and competitive driver analysis to identify emerging trends in the real estate sector.",
+        "Analyzed regional market data to support the category management team in pricing strategies and inventory positioning.",
+        "Prepared weekly performance reports and presentations for senior management, highlighting key metrics and process improvement areas.",
+        "Supported cross-functional collaboration between marketing and sales teams to streamline lead management and client onboarding workflows.",
+        "Contributed to the development of business cases for new project launches by synthesizing consumer behavior data and competitor landscape assessments."
+      ]
+    }
+  ],
+  "achievements": [],
+  "projects": [],
+  "skills": [
+    {
+      "category": "Core BA",
+      "items": ["Requirements Elicitation", "User Stories", "Acceptance Criteria", "Functional & Non-Functional Analysis", "BRD", "FRD", "SRS", "MoSCoW Prioritization", "Backlog Management", "GAP Analysis"]
+    },
+    {
+      "category": "Support & Integration",
+      "items": ["Product Integration & Go-Live Support", "SLA-driven Issue Resolution", "Client Communication", "Change Request Management"]
+    },
+    {
+      "category": "Process & Modelling",
+      "items": ["AS-IS/TO-BE Mapping", "BPMN", "Use Cases", "Process Gap Analysis", "Stakeholder Management"]
+    },
+    {
+      "category": "Data & Analytics",
+      "items": ["SQL", "Tableau", "Power BI", "Advanced Excel (VBA/Macros)", "Dashboard & Operational Risk Monitoring"]
+    },
+    {
+      "category": "Tools",
+      "items": ["Jira", "Confluence", "Microsoft Visio", "SAP Commerce (CX/Hybris)"]
+    },
+    {
+      "category": "Domains",
+      "items": ["ERP/SAP", "E-Commerce", "B2B & B2C", "Information Security & Risk Awareness"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Amity Business School",
+      "degree": "Master of Business Administration (MBA)",
+      "dates": "2020 – 2022"
+    },
+    {
+      "institution": "Jain University",
+      "degree": "Bachelor of Arts",
+      "dates": "2017 – 2020"
+    }
+  ],
+  "certifications": [],
+  "awards": [],
+  "extra": [
+    {
+      "section": "Volunteering",
+      "title": "Bliss EV Community",
+      "role": "Volunteer Contributor",
+      "dates": "2023 – Present",
+      "bullets": [
+        "Actively contribute to community initiatives focused on sustainable mobility and electric vehicle awareness.",
+        "Support event coordination and outreach programs to foster engagement among EV enthusiasts and stakeholders."
+      ]
+    }
+  ]
+}
