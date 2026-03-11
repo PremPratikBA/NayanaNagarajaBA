@@ -36,15 +36,13 @@ export default function Hero() {
           <h2 className="text-sky-400 font-mono text-sm md:text-base mb-4 tracking-wider uppercase">
             {resumeData.basics.location}
           </h2>
-          <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter text-white mb-6 leading-tight">
-            {resumeData.basics.name.split(' ').map((word, i) => (
-              <span key={i} className="block">{word}</span>
-            ))}
+          <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter text-white mb-6 leading-tight whitespace-nowrap">
+            {resumeData.basics.name}
           </h1>
-          <h3 className="text-2xl md:text-3xl lg:text-4xl text-slate-300 font-light mb-8">
+          <h3 className="text-xl md:text-2xl lg:text-3xl text-[#6b84de] font-medium tracking-wide mb-8 font-sans drop-shadow-sm">
             {resumeData.basics.title}
           </h3>
-          <p className="text-slate-400 max-w-2xl text-lg leading-relaxed mb-12">
+          <p className="text-white border-white max-w-2xl text-lg leading-relaxed mb-12">
             {resumeData.basics.summary}
           </p>
 

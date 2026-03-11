@@ -36,7 +36,7 @@ export default function Splash({ onComplete }: { onComplete: () => void }) {
         className="flex flex-col items-center"
       >
         <div className="text-6xl font-bold tracking-tighter mb-8 bg-clip-text text-transparent bg-gradient-to-r from-sky-400 to-indigo-500">
-          NKN
+          NN
         </div>
         <div className="w-48 h-1 bg-slate-800 rounded-full overflow-hidden">
           <motion.div

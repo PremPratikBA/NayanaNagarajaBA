@@ -39,7 +39,7 @@ export default function Navbar() {
       >
         <div className="max-w-7xl mx-auto px-6 md:px-12 flex items-center justify-between">
           <div className="text-xl font-bold tracking-tighter text-white">
-            NKN<span className="text-sky-400">.</span>
+            NN<span className="text-sky-400">.</span>
           </div>
 
           {/* Desktop Nav */}

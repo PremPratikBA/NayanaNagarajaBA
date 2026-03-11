@@ -37,7 +37,7 @@ export default function App() {
             <Extra />
           </main>
           <footer className="py-8 text-center text-slate-500 text-sm border-t border-slate-800/50 bg-slate-950/50 backdrop-blur-sm relative z-10">
-            <p>© {new Date().getFullYear()} Nayana Kotrappa Nagarja. All rights reserved.</p>
+            <p>© {new Date().getFullYear()} Nayana Nagaraja. All rights reserved.</p>
           </footer>
         </>
       )}
